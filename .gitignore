@@ -1,0 +1,10 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Archivos Python
+__pycache__/
+*.pyc
+
+# Excel temporales
+~$*.xlsx
